@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="body">
+  <header class="header">
+    <div class="container container--big">
+      <nav class="menu">
+        <a class="logo" href="#body">
+          <img class="logo__img" src="images/logo.svg" alt="логотип сайту" width="40" height="15">
+        </a>
+        <button class="menu__button" type="button" aria-label="Відкриття меню">
+          <span class="menu__button-line"></span>
+        </button>
+        <ul class="menu__list">
+          <li class="menu__item">
+            <a class="menu__link" href="#about">
+              Про гурт
+            </a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#concerts">
+              Концерти
+            </a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#members">
+              Галерея
+            </a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="#footer">
+              Контакти
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="main">
+    <section class="hero" id="hero">
+      <div class="container">
+        <h1 class="hero__title">
+          Гурт «Грим та Грім»
+        </h1>
+        <p class="hero__subtitle">
+          Справжній український рок, який гуркоче в серці.
+        </p>
+        <p class="hero__text">
+          «Грим та Грім» — це поєднання <span class="hero__text--accent">потужних</span> гітарних рифів, чесних текстів
+          і вибуховох
+          енергії сцени. Ми граємо для тих, хто цінує живий звук, свободу та силу музики.
+        </p>
+        <p class="hero__text">
+          <a class="hero__text--accent hero__text--link" href="#concerts">Наші концерти</a> — це завжди контакт з залом,
+          драйв і емоції.
+          Приєднуйся до нас на
+          найближчих виступах і відчуй цей саунд наживо!
+        </p>
+        <a class="hero__link" href="#concerts">
+          заказати квиток
+        </a>
+      </div>
+    </section>
+    <section class="concerts" id="concerts">
+      <div class="container">
+        <div class="concerts__content">
+          <h2 class="concerts__title title">
+            Найближчі концерти
+          </h2>
+          <table class="table">
+            <tr class="table__head">
+              <th class="table__header">Місто/Заклад</th>
+              <th class="table__header">К-сть місць</th>
+              <th class="table__header">Дата і час</th>
+              <th class="table__header sr-only">Дія</th>
+            </tr>
+            <tr class="table__row">
+              <td class="table__cell">Київ — Docker-G Pub</td>
+              <td class="table__cell">250</td>
+              <td class="table__cell">
+                <time datetime="2025-10-25 19:00">25.10.2025, 19:00</time>
+              </td>
+              <td class="table__cell">
+                <a class="table__link" href="#">Замовити квиток</a>
+              </td>
+            </tr>
+            <tr class="table__row">
+              <td class="table__cell">Львів — !FESTrepublic</td>
+              <td class="table__cell">400</td>
+              <td class="table__cell">
+                <time datetime="2025-11-01 20:00">01.11.2025, 20:00</time>
+              </td>
+              <td class="table__cell">
+                <a class="table__link" href="#">Замовити квиток</a>
+              </td>
+            </tr>
+            <tr class="table__row">
+              <td class="table__cell">Одеса — Зелен театр</td>
+              <td class="table__cell">700</td>
+              <td class="table__cell">
+                <time datetime="2025-11-09 19:30">09.11.2025, 19:30</time>
+              </td>
+              <td class="table__cell">
+                <a class="table__link" href="#">Замовити квиток</a>
+              </td>
+            </tr>
+            <tr class="table__row">
+              <td class="table__cell">Харків — ArtZavod</td>
+              <td class="table__cell">500</td>
+              <td class="table__cell">
+                <time datetime="2025-11-16 19:00">16.11.2025, 19:00</time>
+              </td>
+              <td class="table__cell">
+                <a class="table__link" href="#">Замовити квиток</a>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="members" id="members">
+      <div class="container">
+        <h2 class="members__title title">
+          Учасники гурту
+        </h2>
+        <ul class="members__list">
+          <li class="members__item">
+            <img class="members__img" src="images/members-1.jpg" alt="Максим" width="296" height="220">
+            <p class="members__text">
+              Максим - гітара
+            </p>
+          </li>
+          <li class="members__item">
+            <img class="members__img" src="images/members-2.jpg" alt="Олена" width="296" height="220">
+            <p class="members__text">
+              Олена - вокал
+            </p>
+          </li>
+          <li class="members__item">
+            <img class="members__img" src="images/members-3.jpg" alt="Тарас" width="296" height="220">
+            <p class="members__text">
+              Тарас - барабани
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="about__title title">
+          Наша історія
+        </h2>
+        <div class="about__top">
+          <div class="about__description">
+            <p class="about__text">
+              «Грим та Грім» народився з бажання створювати музику, яка відчувається серцем. Ми почали свій шлях у
+              маленькій студії в
+              центрі Києва, де кожен акорд, кожне слово було наповнене емоціями та переживаннями. Це було місце, де
+              народжувались наші
+              перші пісні, де ми вчились грати разом як єдиний організм.
+            </p>
+            <p class="about__text">
+              За роки нашої діяльності ми виступили на десятках сцен, від невеликих клубів до великих фестивалів. Наша
+              музика — це
+              поєднання традиційного року з сучасними елементами, що робить її унікальною та впізнаваною. Ми не боїмось
+              експериментувати з звуком, додаючи електронні елементи або народні інструменти.
+            </p>
+          </div>
+          <img class="about__image" src="images/about.jpg" alt="Виступ гурту" width="446" height="198">
+        </div>
+        <p class="about__text">
+          Кожен наш виступ — це не просто концерт, а справжня подія, де ми ділимося своєю енергією з глядачами та
+          створюємо
+          неповторну атмосферу. Ми віримо, що музика має силу об'єднувати людей, створювати спільноти та надихати на
+          зміни.
+        </p>
+        <p class="about__text">
+          Наш колектив складається з досвідчених музикантів, кожен з яких привносить свій унікальний стиль та бачення.
+          Максим
+          створює неймовірні гітарні рифи, Олена зачаровує своїм вокалом, а Тарас тримає ритм, який змушує серця битися
+          в унісон з
+          музикою.
+        </p>
+      </div>
+    </section>
+    <section class="contacts">
+      <div class="container">
+        <h2 class="contacts__title title">
+          Зв'яжись з нами
+        </h2>
+        <p class="contacts__subtitle">
+          Хочеш заказати виступ або маєш питання? Пиши!
+        </p>
+        <div class="contacts__wrapper">
+          <form class="form">
+            <div class="form__top">
+              <label class="form__label" for="username">
+                Ім'я
+                <input class="form__input" type="text" id="username" name="username" required>
+              </label>
+              <label class="form__label" for="email">
+                Email
+                <input class="form__input" type="email" id="email" name="email" required>
+              </label>
+            </div>
+            <label class="form__label form__label--big" for="message">Повідомлення
+              <textarea class="form__input form__input--textarea" id="message" name="message"
+                placeholder="Розкажіть про свої ідеї..." required></textarea>
+            </label>
+            <button class="form__button" type="submit">
+              Відправити
+            </button>
+          </form>
+          <div class="contacts__map">
+            <h3 class="contacts__map-title">
+              Наше місцезнаходження
+            </h3>
+            <iframe class="contacts__map-iframe"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.245199295245!2d30.529320973158686!3d50.402403556697884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf4ee15a4505%3A0x764931d2170146fe!2z0JrQuNGX0LIsIDAyMDAw!5e0!3m2!1suk!2sua!4v1771866371876!5m2!1suk!2sua"
+              style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__top">
+        <p class="footer__text">
+          © 2025 «Грим та Грім». Всі права захищені.
+        </p>
+        <ul class="social__list">
+          <li class="social__item">
+            <a class="social__link" href="#">
+              Instagram
+            </a>
+          </li>
+          <li class="social__item">
+            <a class="social__link" href="#">
+              YouTube
+            </a>
+          </li>
+          <li class="social__item">
+            <a class="social__link" href="#">
+              Facebook
+            </a>
+          </li>
+        </ul>
+      </div>
+      <address class="footer__contacts">
+        <ul class="footer__contacts-list">
+          <li class="footer__contacts-item">
+            <a class="footer__contacts-link" href="mailto:booking@lotoplay">
+              booking@lotoplay
+            </a>
+          </li>
+          <li class="footer__contacts-item">
+            <a class="footer__contacts-link" href="tel:+380991234567">
+              +38 (099) 123-45-67
+            </a>
+          </li>
+        </ul>
+      </address>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
