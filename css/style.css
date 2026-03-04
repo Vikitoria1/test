@@ -229,7 +229,7 @@ body {
 
 .table__cell {
   padding: 14px 16px;
-  color: #fff;
+  color: #E7E7E7;
 }
 
 .table__link {
@@ -368,6 +368,11 @@ body {
   width: 100%;
   padding: 14px;
   margin-top: 11px;
+  transition: outline 0.5s;
+}
+
+.form__input:focus {
+  outline: 1px solid #AEB3BE;
 }
 
 .form__label--big {
